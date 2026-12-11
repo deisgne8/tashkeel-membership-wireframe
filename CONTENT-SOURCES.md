@@ -22,4 +22,4 @@ Clay prices remain explicitly provisional. Social AED 3,400/year and its propose
 
 ## Scope
 
-This update exposes membership prices, proposed benefits, additional charges, pending customer terms, and corresponding selection fields. It does not implement Zoho CRM, pass/attendance tracking, secure identity uploads, Arabic translation, internal scoring or staff workflows. Those document instructions are not shown as applicant-facing content. Existing comparison removal and annotation cleanup are preserved. Submission remains unconnected.
+This update exposes membership prices, proposed benefits, additional charges, pending customer terms, and corresponding selection fields. It does not implement Zoho CRM, pass/attendance tracking, secure identity uploads, Arabic translation, internal scoring or staff workflows. Those document instructions are not shown as applicant-facing content. Comparison was restored at the user’s request, using the same membership data and selected terms. Annotation cleanup is preserved. Submission remains unconnected.
