@@ -40,3 +40,5 @@ Source: user-supplied `Tashkeel Membership and Spaces Information Booklet Spread
 - Preserve booking, equipment-charge, induction, active-period and discount conditions. Studio access hours do not imply free equipment usage or guaranteed exhibition selection.
 
 Clay, Social, Business Centre, parent and Young Artists Club cards retain their selected 2027 document terms. No invented popularity badges, savings, firing allowances or guaranteed benefits were added.
+
+The Basic Membership tab presents all four duration packages as separate cards (monthly, quarterly, bi-annual and annual), each with its exact benefits and application selection. The All memberships overview retains its compact single Basic card and duration selector.
