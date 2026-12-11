@@ -18,4 +18,4 @@ Images are embedded in `index.html`, so no asset server or build step is require
 
 ## Content sources and provisional terms
 
-See [CONTENT-SOURCES.md](CONTENT-SOURCES.md) for the two supplied Word documents and unresolved differences. The site includes all documented Clay tier rates, Social and parent membership prices, proposed benefits, and pending customer terms. Provisional rates are labelled in cards, details, applications and summaries.
+See [CONTENT-SOURCES.md](CONTENT-SOURCES.md) for the two supplied Word documents and the selected versions of conflicting details. The site includes all documented Clay tier rates, Social and parent membership prices, proposed benefits, and pending customer terms. Provisional rates are labelled in cards, details, applications and summaries.
