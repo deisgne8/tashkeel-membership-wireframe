@@ -42,3 +42,7 @@ Source: user-supplied `Tashkeel Membership and Spaces Information Booklet Spread
 Clay, Social, Business Centre, parent and Young Artists Club cards retain their selected 2027 document terms. No invented popularity badges, savings, firing allowances or guaranteed benefits were added.
 
 The Basic Membership tab presents all four duration packages as separate cards (monthly, quarterly, bi-annual and annual), each with its exact benefits and application selection. The All memberships overview retains its compact single Basic card and duration selector.
+
+## Application validation
+
+Continue and navigation between visited steps retain entered answers without requiring completion. Final Submit validates all currently applicable fields across every step, including formats, required choices, declarations and the existing private-studio age rule. Errors are shown in a linked step summary and beside each field; hidden conditional fields are excluded. Successful validation still leads to the existing honest, unconnected-submission summary.
