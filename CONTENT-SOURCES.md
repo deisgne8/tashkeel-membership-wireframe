@@ -23,3 +23,20 @@ Clay prices remain explicitly provisional. Social AED 3,400/year and its propose
 ## Scope
 
 This update exposes membership prices, proposed benefits, additional charges, pending customer terms, and corresponding selection fields. It does not implement Zoho CRM, pass/attendance tracking, secure identity uploads, Arabic translation, internal scoring or staff workflows. Those document instructions are not shown as applicant-facing content. Comparison was restored at the user’s request, using the same membership data and selected terms. Annotation cleanup is preserved. Submission remains unconnected.
+
+## Package cards and booklet benefits
+
+The membership cards now use a pricing-package layout: total fee excluding VAT, a duration / studio / tier selector, an application action, checkmarked access and member privileges, and full terms. The selected package is preserved in details and application flows. Cards, detail drawers and comparison use shared benefit data.
+
+Source: user-supplied `Tashkeel Membership and Spaces Information Booklet Spreads_SMALL.pdf`, printed pp. 28–33 (PDF spreads 15–17). The booklet identifies its rates as 2026; the existing 2027 document prices remain unchanged.
+
+- Basic: 2 / 2 / 4 / 8 specialist studio hours per month for 1 / 3 / 6 / 12 months; workshop discounts 5% / 10% / 15% / 15%. Choose the English matrix's 15% annual workshop discount over the conflicting Arabic 20%.
+- Private Studio: 4 specialist hours per month for six months, 8 for annual; 20% workshop discount.
+- Limited: 12 days by booking for specialist studios and the listed meeting / conference / podcast / equipment facilities. The period and whether allowances are shared remain explicitly pending; do not invent a monthly or annual entitlement.
+- Premium: full access to the listed facilities by booking, with equipment and production charges separately applicable.
+- For rented private studios, choose the specific p. 30 24/7 studio-office access statement over the general 12/6 statement. General facilities retain regular business hours.
+- Basic and Private Studio: 5% meeting-room discount, 20% conference-room discount, and discounted podcast/equipment rates. All four studio membership types: 5% Tashkeel Shop and 20% Gerbou discount, exhibition open-call eligibility.
+- Annual Basic and Private Studio: one social media post plus two stories, 24-hour campaign. Basic + Clay inherits Basic benefits for its matched duration; Clay allowances remain provisional.
+- Preserve booking, equipment-charge, induction, active-period and discount conditions. Studio access hours do not imply free equipment usage or guaranteed exhibition selection.
+
+Clay, Social, Business Centre, parent and Young Artists Club cards retain their selected 2027 document terms. No invented popularity badges, savings, firing allowances or guaranteed benefits were added.
