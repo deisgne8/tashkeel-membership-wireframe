@@ -46,3 +46,5 @@ The Basic Membership tab presents all four duration packages as separate cards (
 ## Application validation
 
 Continue and navigation between visited steps retain entered answers without requiring completion. Final Submit validates all currently applicable fields across every step, including formats, required choices, declarations and the existing private-studio age rule. Errors are shown in a linked step summary and beside each field; hidden conditional fields are excluded. Successful validation still leads to the existing honest, unconnected-submission summary.
+
+The Business Centre Membership tab now shows separate 1-month (AED 3,000), 3-month (AED 8,500) and 6-month (AED 15,000) cards. Each carries its selected period into details and the application. The All memberships overview retains the duration selector.
