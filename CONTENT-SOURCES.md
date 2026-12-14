@@ -52,3 +52,5 @@ The Business Centre Membership tab now shows separate 1-month (AED 3,000), 3-mon
 Interview availability, preferred interview date and preferred interview time fields were removed from every application route at the user’s request. They are also excluded from review summaries and submission validation.
 
 Clay and Basic + Clay each have separate Standard, Professional and Commercial cards. Each tier offers only its four durations (1, 3, 6 and 12 months). The comparison uses two tables with three tier columns each; selected fees and application tier/duration remain linked to the original rate arrays. All Clay prices remain provisional.
+
+Private studio navigation is split into Private Studio – Individual and Private Studio Business. Both show the existing Private Studio, Limited and Premium plans at unchanged fees. Cards and details in each tab open the artist or businessStudio application directly, preserving the selected package. The All memberships overview and comparison retain the pathway chooser.
