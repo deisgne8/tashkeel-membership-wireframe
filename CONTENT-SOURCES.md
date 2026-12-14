@@ -50,3 +50,5 @@ Continue and navigation between visited steps retain entered answers without req
 The Business Centre Membership tab now shows separate 1-month (AED 3,000), 3-month (AED 8,500) and 6-month (AED 15,000) cards. Each carries its selected period into details and the application. The All memberships overview retains the duration selector.
 
 Interview availability, preferred interview date and preferred interview time fields were removed from every application route at the user’s request. They are also excluded from review summaries and submission validation.
+
+Clay and Basic + Clay each have separate Standard, Professional and Commercial cards. Each tier offers only its four durations (1, 3, 6 and 12 months). The comparison uses two tables with three tier columns each; selected fees and application tier/duration remain linked to the original rate arrays. All Clay prices remain provisional.
