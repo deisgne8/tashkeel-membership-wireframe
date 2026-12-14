@@ -62,3 +62,9 @@ Business applicants can configure quantities of 17 m² and 23 m² studios under 
 The business configurator, editable application quantities, itemised totals, review, session draft and completion summary retain the same selection. Invalid quantities and unsupported combinations are flagged at final application submission; Continue remains unrestricted within the form. Ejari retains the annual-contract requirement. The individual route is unchanged. Availability, allocation and adjacency remain subject to review, and online submission remains unconnected.
 
 Validation: browser checks covered all three business membership rate combinations, mixed sizes, six-month 17 m² bookings, zero/negative/fractional quantities, unsupported rates, draft save/resume, final validation and completion, Ejari, all business entry paths and the individual route. Desktop, tablet and mobile screenshots were inspected with no horizontal overflow in the new configurator or application.
+
+## Compact comparison
+
+Comparison tables keep membership names, space, package selectors, total fees and application actions visible. Access & benefits, Member privileges (where listed), and Conditions & eligibility are collapsed by default, with each control expanding its section across all columns together. Existing access, privileges, booking notes and eligibility text are retained. Expansion state survives package and comparison-group changes during the page session, while package changes refresh the relevant content and price. Native keyboard-operable buttons expose their expanded state and controlled panel.
+
+Verified all comparison groups, Clay's two tables, shared row expansion/collapse, keyboard controls, package-dependent benefits and pricing, retained selections and application entry. Desktop, tablet and mobile screenshots were reviewed; the comparison retains its horizontal swipe on smaller screens without page overflow.
