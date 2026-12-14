@@ -68,3 +68,9 @@ Validation: browser checks covered all three business membership rate combinatio
 Comparison tables keep membership names, space, package selectors, total fees and application actions visible. Access & benefits, Member privileges (where listed), and Conditions & eligibility are collapsed by default, with each control expanding its section across all columns together. Existing access, privileges, booking notes and eligibility text are retained. Expansion state survives package and comparison-group changes during the page session, while package changes refresh the relevant content and price. Native keyboard-operable buttons expose their expanded state and controlled panel.
 
 Verified all comparison groups, Clay's two tables, shared row expansion/collapse, keyboard controls, package-dependent benefits and pricing, retained selections and application entry. Desktop, tablet and mobile screenshots were reviewed; the comparison retains its horizontal swipe on smaller screens without page overflow.
+
+## Parent eligibility field
+
+Parent Business Centre applications use one required eligibility field, “Child’s membership ID”, with the user-approved helper text: “Available to a registered parent or guardian of an active Young Artists Club member. Our team will verify eligibility before approval.” The existing childRef storage key is retained for saved drafts and review summaries. Staff must check the child's active membership and match the applicant to its registered parent/guardian before approval. No OTP, extra login or automated eligibility verification was added. Comparison eligibility copy uses the same membership-ID terminology.
+
+Checked parent-only display, the required field at final validation, unrestricted Continue, retention in review, and desktop/mobile rendering.
