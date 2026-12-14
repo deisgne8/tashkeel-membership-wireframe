@@ -54,3 +54,11 @@ Interview availability, preferred interview date and preferred interview time fi
 Clay and Basic + Clay each have separate Standard, Professional and Commercial cards. Each tier offers only its four durations (1, 3, 6 and 12 months). The comparison uses two tables with three tier columns each; selected fees and application tier/duration remain linked to the original rate arrays. All Clay prices remain provisional.
 
 Private studio navigation is split into Private Studio – Individual and Private Studio Business. Both show the existing Private Studio, Limited and Premium plans at unchanged fees. Cards and details in each tab open the artist or businessStudio application directly, preserving the selected package. The All memberships overview and comparison retain the pathway chooser.
+
+## Business multi-studio applications
+
+Business applicants can configure quantities of 17 m² and 23 m² studios under Private Studio, Limited or Premium membership. Quantities share one membership tier and contract duration; amounts use the existing published per-studio fee arrays without discounts or inferred rates. For example, Private Studio annual 2 × 17 m² + 1 × 23 m² totals AED 141,000 excluding VAT, with an indicative AED 11,750 refundable deposit (one month equivalent across all studios). The source has no 23 m² six-month price, so that combination must be changed before applying; quantities are not silently removed.
+
+The business configurator, editable application quantities, itemised totals, review, session draft and completion summary retain the same selection. Invalid quantities and unsupported combinations are flagged at final application submission; Continue remains unrestricted within the form. Ejari retains the annual-contract requirement. The individual route is unchanged. Availability, allocation and adjacency remain subject to review, and online submission remains unconnected.
+
+Validation: browser checks covered all three business membership rate combinations, mixed sizes, six-month 17 m² bookings, zero/negative/fractional quantities, unsupported rates, draft save/resume, final validation and completion, Ejari, all business entry paths and the individual route. Desktop, tablet and mobile screenshots were inspected with no horizontal overflow in the new configurator or application.
